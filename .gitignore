@@ -1,7 +1,17 @@
 node_modules/
-.local/
-.crew/runs/
-.crew/meetings/
+dist/
 output/
-# Superseded local specification; use the structured JSON specification.
-docs/specs/reviewer-split-20261117.zh.md
+reports/
+.crew/
+.local/
+_backup*/
+t3code-ref/
+.env
+.env.*
+!.env.example
+*.log
+*.tsbuildinfo
+*.pem
+*.key
+.DS_Store
+Thumbs.db

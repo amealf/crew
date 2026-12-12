@@ -1,0 +1,17 @@
+<svg id="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <mask id="crew-inf-weave" maskUnits="userSpaceOnUse">
+      <rect width="256" height="256" fill="#ffffff" />
+      <path d="M 110 110 L 146 146" stroke="#000000" stroke-width="38" stroke-linecap="butt" fill="none" />
+    </mask>
+  </defs>
+
+  <!-- Crisp flat white squircle with clean cool-gray rim -->
+  <rect x="10" y="10" width="236" height="236" rx="58" fill="#ffffff" stroke="#cbd2dd" stroke-width="6" />
+
+  <!-- High-contrast monochrome two-tone continuous infinity loop -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 101.13 101.13 L 154.87 154.87 A 38.00 38.00 0 1 0 154.87 101.13 L 101.13 154.87 A 38.00 38.00 0 1 1 101.13 101.13 Z" stroke="#6f7a8c" stroke-width="18" mask="url(#crew-inf-weave)" />
+    <path d="M 101.13 101.13 L 154.87 154.87 A 38.00 38.00 0 1 0 154.87 101.13" stroke="#141824" stroke-width="18" />
+  </g>
+</svg>
